@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cloud Bite</title>
+  <link rel="icon" href="./Images/logo bite.png" type="image/png">
+  <style>
+    .header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 20px;
+  background:black;
+  color: white;
+ 
+ }
+  .bite{
+  width: 70px;
+  height: auto;
+  
+ }
+.logo {
+  font-size: 30px;
+  font-weight: bold;
+  animation: slideLeft 1s ease;
+  font-family: 'Lobster', cursive;
+  font-size: 50px;
+}
+.nav a {
+  margin: 0 15px;
+  color: white;
+  text-decoration: none;
+  position: relative;
+  animation: slideDown 1s ease;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.btn {
+  background: orange;
+  padding: 8px 18px;
+  border-radius: 20px;
+  transition: 0.3s;
+}
+.nav a:hover {
+  color: orange;
+}
+.nav a::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  background: orange;
+  left: 0;
+  bottom: -5px;
+  transition: 0.3s;
+}
+.nav a:hover::after {
+  width: 100%;
+}
+@keyframes slideLeft {
+  from {
+    transform: translateX(-100px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+@keyframes slideDown {
+  from {
+    transform: translateY(-50px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+    body {
+      font-family: Arial, sans-serif;
+      background: #111;
+      color: #fff;
+      margin: 0;
+    }
+        .menu-title {
+      text-align: center;
+      padding: 30px;
+      font-size: 40px;
+      letter-spacing: 2px;
+      background-color: black;
+      margin: auto;
+    }
+    .menu-container {
+      background-image: url(./assets/Images/menu\ back\ 1.jpg);
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 25px;
+      padding: 20px;
+      border: 10px;
+      border-width: 40px;
+    }
+    .menu-card {
+      background-color: black;
+      width: 260px;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+      transform: translateY(50px);
+      opacity: 0;
+      animation: fadeUp 1s ease forwards;
+    }
+    .menu-card:nth-child(2) {
+      animation-delay: 0.2s;
+    }
+    .menu-card:nth-child(3) {
+      animation-delay: 0.4s;
+    }
+    .menu-card:nth-child(4) {
+      animation-delay: 0.6s;
+    }
+    .menu-card:nth-child(5) {
+      animation-delay: 0.8s;
+    }
+    .menu-card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      transition: transform 0.5s;
+    }
+    .menu-card:hover img {
+      transform: scale(1.1);
+    }
+    .menu-content {
+      padding: 15px;
+    }
+    .menu-content h3 {
+      margin: 0;
+      font-size: 20px;
+    }
+    .menu-content p {
+      font-size: 14px;
+      color: #bbb;
+      margin: 10px 0;
+    }
+    .price {
+      color: #ff9800;
+      font-weight: bold;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 8px 15px;
+      background: #ff9800;
+      color: #000;
+      border-radius: 20px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+    .btn:hover {
+      background: #fff;
+    }
+    @keyframes fadeUp {
+      to {
+        transform: translateY(0);
+        opacity: 1;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!--Header-->
+  <header class="header">   
+        <div class="logo"> <img src="./assets/Images/logo bite.png" alt="bite" class="bite"> <span style="color: rgb(255, 72, 0);">C</span>loud <span style="color:rgb(255, 72, 0) ;">B</span>ite </div>
+        <nav class="nav">
+            <a href="index.html">Home</a>
+            <a href="menu.html" target="_blank">Menu</a>
+            <a href="order.html" target="_blank" class="btn1">Order Now</a>
+            <a href="contact.html" target="_blank">Contact</a>                    
+        </nav>
+    </header>
+    <!--Menu-->
+    <section>
+    <h1 class="menu-title">🍴 Our Special Menu</h1>
+    <div class="menu-container">
+      <div class="menu-card">
+        <img src="./assets/Images/Cheesy_Chicken_Pasta_.jpg" alt="">
+        <div class="menu-content">
+          <h3>Cheese Pizza</h3>
+          <p>Delicious cheesy pizza with fresh toppings</p>
+          <span class="price">₹299</span><br>
+          <a href="#" class="btn">Order Now</a>
+        </div>
+      </div>
+      <div class="menu-card">
+        <img src="./assets/Images/veg-biryani-instant-pot.jpg" alt="biriyani">
+        <div class="menu-content">
+          <h3>Veg Biriyani</h3>
+          <p>Spicy Veg Biriyani</p>
+          <span class="price">₹150</span><br>
+          <a href="#" class="btn">Order Now</a>
+        </div>
+      </div>
+      <div class="menu-card">
+        <img src="./assets/Images/air-fryer-paneer-tikka-featured.jpg" alt="tikka">
+        <div class="menu-content">
+          <h3>Paneer Tikka</h3>
+          <p>Juicy grilled chicken burger</p>
+          <span class="price">₹100</span><br>
+          <a href="#" class="btn">Order Now</a>
+        </div>
+      </div>
+      <div class="menu-card">
+        <img src="./assets/Images/Pasta italian.jpg" alt="Pasta">
+        <div class="menu-content">
+          <h3>Italian Pasta</h3>
+          <p>Creamy pasta with herbs</p>
+          <span class="price">₹249</span><br>
+          <a href="#" class="btn">Order Now</a>
+        </div>
+      </div>
+      <div class="menu-card">
+        <img src="./assets/Images/chicken-burgers.avif" alt="Burger">
+        <div class="menu-content">
+          <h3>Chicken Burger</h3>
+          <p>Juicy grilled chicken burger</p>
+          <span class="price">₹199</span><br>
+          <a href="#" class="btn">Order Now</a>
+        </div>
+      </div>
+      <div class="menu-card">
+        <img src="./assets/Images/hybiriyani.avif" alt="Biriyani">
+        <div class="menu-content">
+          <h3>Hyderabadi Biryani</h3>
+          <p>Authentic spicy mutton biryani</p>
+          <span class="price">₹349</span><br>
+          <a href="#" class="btn">Order Now</a>
+        </div>
+      </div>
+      <div class="menu-card">
+        <img src="./assets/Images/tandoori-chicken-recipe.jpg" alt="Tandoori">
+        <div class="menu-content">
+          <h3>chicken Tandoori</h3>
+          <p>Authentic spicy Tandoori</p>
+          <span class="price">₹400</span><br>
+          <a href="#" class="btn">Order Now</a>
+        </div>
+      </div>
+    </div>
+    </div>
+  </section>
+</body>
+
+</html>

@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cloud Bite</title>
+    <link rel="icon" href="./Images/logo bite.png" type="image/png">
+    <style>
+        /* Header*/
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 20px;
+            background: black;
+            color: white;
+
+        }
+
+        .bite {
+            width: 70px;
+            height: auto;
+
+        }
+
+        .logo {
+            font-size: 30px;
+            font-weight: bold;
+            animation: slideLeft 1s ease;
+            font-family: 'Lobster', cursive;
+            font-size: 50px;
+        }
+
+        .nav a {
+            margin: 0 15px;
+            color: white;
+            text-decoration: none;
+            position: relative;
+            animation: slideDown 1s ease;
+            font-weight: bold;
+            font-size: 20px;
+        }
+
+        .btn {
+            background: orange;
+            padding: 8px 18px;
+            border-radius: 20px;
+            transition: 0.3s;
+        }
+
+        .nav a:hover {
+            color: orange;
+        }
+
+        .nav a::after {
+            content: "";
+            position: absolute;
+            width: 0%;
+            height: 2px;
+            background: orange;
+            left: 0;
+            bottom: -5px;
+            transition: 0.3s;
+        }
+
+        .nav a:hover::after {
+            width: 100%;
+        }
+
+        @keyframes slideLeft {
+            from {
+                transform: translateX(-100px);
+                opacity: 0;
+            }
+
+            to {
+                transform: translateX(0);
+                opacity: 1;
+            }
+        }
+
+        @keyframes slideDown {
+            from {
+                transform: translateY(-50px);
+                opacity: 0;
+            }
+
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        /* Order Page*/
+        .order {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            display: flex;
+            background-image: url(./assets/Images/back3.avif);
+            background-size: cover;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            position: relative;
+        }
+
+        .container {
+            width: 800px;
+            display: flex;
+            background: #fff;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+            animation: slideUp 3s ease;
+        }
+
+        .summary {
+            width: 40%;
+            background: burlywood;
+            color: black;
+            padding: 20px;
+        }
+
+        .summary h2 {
+            text-align: center;
+        }
+
+        .item {
+            margin: 15px 0;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .total {
+            border-top: 1px solid #555;
+            margin-top: 20px;
+            padding-top: 10px;
+            font-size: 18px;
+        }
+
+        .form-section {
+            width: 60%;
+            padding: 30px;
+        }
+
+        .form-section h2 {
+            margin-bottom: 20px;
+        }
+
+        .input-box {
+            position: relative;
+            margin-bottom: 20px;
+        }
+
+        .input-box input {
+            width: 100%;
+            padding: 10px;
+            border: none;
+            border-bottom: 2px solid #ccc;
+            outline: none;
+            transition: 0.3s;
+        }
+
+        .input-box label {
+            position: absolute;
+            top: 10px;
+            left: 0;
+            color: #999;
+            pointer-events: none;
+            transition: 0.3s;
+        }
+
+        .btn {
+            width: 100%;
+            padding: 12px;
+            background: #ff9800;
+            border: none;
+            color: #000;
+            font-size: 16px;
+            border-radius: 25px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #000;
+            color: #fff;
+        }
+
+        @keyframes slideUp {
+            from {
+                transform: translateY(100px);
+                opacity: 0;
+            }
+
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!--Header-->
+    <header class="header">
+        <div class="logo"> <img src="./assets/Images/logo bite.png" alt="bite" class="bite"> <span
+                style="color: rgb(255, 72, 0);">C</span>loud <span style="color:rgb(255, 72, 0) ;">B</span>ite </div>
+        <nav class="nav">
+            <a href="">Home</a>
+            <a href="menu.html" target="_blank">Menu</a>
+            <a href="order.html" target="_blank" class="btn1">Order Now</a>
+            <a href="contact.html" target="_blank">Contact</a>
+        </nav>
+    </header>
+    <!--Order Page-->
+    <section class="order">
+        <div class="container">
+            <div class="summary">
+                <h2>🧾 Your Order</h2>
+                <div class="item">
+                    <span>Pizza</span>
+                    <span>₹299</span>
+                </div>
+                <div class="item">
+                    <span>Burger</span>
+                    <span>₹199</span>
+                </div>
+                <div class="total">
+                    <strong>Total: ₹498</strong>
+                </div>
+            </div>
+            <div class="form-section">
+                <h2>🧍 Customer Details</h2>
+                <div class="input-box">
+                    <input type="text" required>
+                    <label>Full Name</label>
+                </div>
+                <div class="input-box">
+                    <input type="text" required>
+                    <label>Address</label>
+                </div>
+                <div class="input-box">
+                    <input type="tel" required>
+                    <label>Phone Number</label>
+                </div>
+                <button class="btn" onclick="placeOrder()">Place Order</button>
+            </div>
+        </div>
+    </section>
+</body>
+
+</html>
